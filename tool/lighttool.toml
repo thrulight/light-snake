@@ -1,6 +1,6 @@
 [tool]
 id = "com.elie.snake"
-label = "Sample"
+label = "Snake"
 description = "Snake game built for LightOS."
 author = "Elie"
 category = "Games"
