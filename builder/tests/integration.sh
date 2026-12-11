@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# End-to-end builder check: builds the sample tool and the fixtures in
+# End-to-end builder check: builds the snake tool and the fixtures in
 # tests/fixtures/ through bin/build.sh, then checks every packaged
 # native library is approved by the build's native-libraries.json.
 #
 # usage: tests/integration.sh IMAGE WORKDIR [FIXTURE...]
 #
-# FIXTURE is "sample" or a directory name under tests/fixtures/; defaults to
+# FIXTURE is "snake" or a directory name under tests/fixtures/; defaults to
 # all of them. WORKDIR must not exist and, with Colima/Docker Desktop, must be
 # under a directory shared with the Docker VM (e.g. $HOME).
 
@@ -22,7 +22,7 @@ SDK_ROOT="$(cd "$BUILDER/.." && pwd)"
 if [[ $# -gt 0 ]]; then
     FIXTURES=("$@")
 else
-    FIXTURES=(sample)
+    FIXTURES=(snake)
     for dir in "$BUILDER"/tests/fixtures/*/; do
         FIXTURES+=("$(basename "$dir")")
     done

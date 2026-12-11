@@ -1,6 +1,9 @@
 [tool]
-id = "com.example.mytool"
-label = "Light SDK Tool"
+id = "com.elie.snake"
+label = "Sample"
+description = "Snake game built for LightOS."
+author = "Elie"
+category = "Games"
 versionCode = 1
 versionName = "1.0.0"
 permissions = ["android.permission.INTERNET"]

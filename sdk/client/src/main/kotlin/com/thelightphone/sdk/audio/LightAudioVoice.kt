@@ -35,7 +35,7 @@ class LightAudioVoice internal constructor(
     private var released = false
 
     /**
-     * Play [pcm] as mono 16-bit audio at the voice's sample rate, re-triggering
+     * Play [pcm] as mono 16-bit audio at the voice's snake rate, re-triggering
      * if the voice is already sounding.
      *
      * Does nothing for empty input, after [release], or when audio focus or

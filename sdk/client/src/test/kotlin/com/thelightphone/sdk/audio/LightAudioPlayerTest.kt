@@ -312,8 +312,8 @@ class LightAudioPlayerTest {
     @Test
     fun sourceUriMapsAssetsAndUrls() {
         assertEquals(
-            "asset:///audio/sample.ogg",
-            LightAudioSource.AssetSource("/audio/sample.ogg").uriString(),
+            "asset:///audio/snake.ogg",
+            LightAudioSource.AssetSource("/audio/snake.ogg").uriString(),
         )
         assertEquals(
             "https://example.com/live.mp3",

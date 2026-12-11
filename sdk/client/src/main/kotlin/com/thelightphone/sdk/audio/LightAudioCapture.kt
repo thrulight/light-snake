@@ -105,7 +105,7 @@ class LightAudioCapture internal constructor(
     }
 
     /**
-     * Returns a conflated cold flow of PCM buffers at the configured sample
+     * Returns a conflated cold flow of PCM buffers at the configured snake
      * rate. Each collection starts microphone capture and cancellation stops it.
      * Slow collectors receive the newest available buffer. The tool must hold
      * `android.permission.RECORD_AUDIO` while collecting.

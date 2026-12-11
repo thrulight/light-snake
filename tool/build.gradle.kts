@@ -77,6 +77,9 @@ kotlin {
 
 dependencies {
     implementation(project(":sdk:client"))
+    implementation("androidx.datastore:datastore-preferences:1.1.1")
+    implementation("androidx.compose.ui:ui-tooling-preview")
+    debugImplementation("androidx.compose.ui:ui-tooling")
     testImplementation(libs.kotlin.test)
     ksp(libs.androidx.room.compiler)
 }

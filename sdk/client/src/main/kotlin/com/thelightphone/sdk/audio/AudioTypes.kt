@@ -255,7 +255,7 @@ internal fun itemUsageFromExtra(value: String?): LightAudioUsage? =
  * Recorder input and encoded-output configuration.
  *
  * @property source microphone processing mode
- * @property sampleRate requested input sample rate in Hz
+ * @property sampleRate requested input snake rate in Hz
  * @property channels requested channel count; use `1` for mono or `2` for stereo
  */
 data class RecorderConfig(
@@ -280,7 +280,7 @@ internal fun MicSource.toMediaRecorderSource(): Int = when (this) {
 /**
  * Raw microphone capture configuration.
  *
- * @property sampleRate requested PCM sample rate in Hz
+ * @property sampleRate requested PCM snake rate in Hz
  * @property bufferFrames preferred frames per emitted buffer. The platform
  *   minimum may increase the actual size
  * @property source microphone processing mode. [MicSource.Unprocessed] bypasses
@@ -296,7 +296,7 @@ data class CaptureConfig(
 /**
  * Audio values reported by the current device.
  *
- * @property sampleRate native output sample rate in Hz
+ * @property sampleRate native output snake rate in Hz
  */
 data class AudioCapabilities(
     val sampleRate: Int

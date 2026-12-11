@@ -333,7 +333,7 @@ python3 -m venv .venv
 cd plugin
 ../gradlew test
 
-# End to end: sample tool + tests/fixtures/ through the proxy (needs a built image)
+# End to end: snake tool + tests/fixtures/ through the proxy (needs a built image)
 builder/tests/integration.sh lightphone/light-builder:<tag> ~/light-builder-integration
 ```
 

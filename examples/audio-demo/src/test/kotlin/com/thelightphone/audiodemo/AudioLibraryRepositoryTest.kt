@@ -35,7 +35,7 @@ class AudioLibraryRepositoryTest {
         File(recordings, "20260101-120000.m4a").writeBytes(byteArrayOf(1))
         File(recordings, "20260102-120000.m4a").writeBytes(byteArrayOf(2))
         val bundled = AudioClip(
-            source = AudioClipSource.AssetSource("audio/sample.mp3"),
+            source = AudioClipSource.AssetSource("audio/snake.mp3"),
             displayName = "Sample",
             usage = LightAudioUsage.Music,
             kind = AudioContentKind.Music,

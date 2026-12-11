@@ -50,7 +50,7 @@ internal fun decodePcmWav(bytes: ByteArray): DecodedWav {
             sum += when (wavFormat.bitsPerSample) {
                 8 -> ((bytes[sampleOffset].toInt() and 0xff) - 128) shl 8
                 16 -> bytes.int16Le(sampleOffset)
-                else -> error("validated bits per sample")
+                else -> error("validated bits per snake")
             }
         }
         samples[frame] = (sum / wavFormat.channels).toShort()
@@ -86,7 +86,7 @@ private fun parseFormat(bytes: ByteArray, offset: Int, size: Int): WavFormat {
     val bitsPerSample = bytes.uint16Le(offset + 14)
     require(audioFormat == PCM_FORMAT) { "Only PCM WAV is supported" }
     require(channels in 1..2) { "Only mono and stereo WAV is supported" }
-    require(sampleRate in 1..Int.MAX_VALUE.toLong()) { "Invalid WAV sample rate" }
+    require(sampleRate in 1..Int.MAX_VALUE.toLong()) { "Invalid WAV snake rate" }
     require(bitsPerSample == 8 || bitsPerSample == 16) { "Only 8-bit and 16-bit WAV is supported" }
     return WavFormat(channels, sampleRate.toInt(), blockAlign, bitsPerSample)
 }
